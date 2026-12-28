@@ -2,7 +2,7 @@
   "meta": {
     "build": {
       "build-date": "2026-12-28",
-      "codified-date": "2024-11-21",
+      "codified-date": "2024-11-22",
       "platform": {
         "reproducible": "true",
         "version": "2.24.4"
@@ -14,7 +14,7 @@
           "name": "umitribe/law-xml"
         },
         {
-          "commit": "999558d13ddb3bab707b5fe620e85c4580f58eac",
+          "commit": "602b8a46254c82ac53dbed8a312e70b5867e4f7a",
           "name": "umitribe/law-xml-codified"
         }
       ],
